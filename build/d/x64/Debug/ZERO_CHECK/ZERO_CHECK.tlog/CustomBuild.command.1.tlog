@@ -1,0 +1,10 @@
+^D:\QT PROJECT\CALCULAT\BUILD\D\CMAKEFILES\021491B90596A52E36129DA7D4C31638\GENERATE.STAMP.RULE
+setlocal
+"C:\Program Files\CMake\bin\cmake.exe" "-SD:/Qt Project/Calculat" "-BD:/Qt Project/Calculat/build/d" --check-stamp-list CMakeFiles/generate.stamp.list --vs-solution-file "D:/Qt Project/Calculat/build/d/Calculat.slnx"
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd

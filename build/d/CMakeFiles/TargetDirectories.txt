@@ -1,0 +1,4 @@
+D:/Qt Project/Calculat/build/d/CMakeFiles/Calculat.dir
+D:/Qt Project/Calculat/build/d/CMakeFiles/INSTALL.dir
+D:/Qt Project/Calculat/build/d/CMakeFiles/ALL_BUILD.dir
+D:/Qt Project/Calculat/build/d/CMakeFiles/ZERO_CHECK.dir
